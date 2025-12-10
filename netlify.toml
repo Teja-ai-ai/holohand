@@ -1,7 +1,6 @@
 # Netlify Configuration
 [build]
-  command = "npm install && npm run build"
-  publish = ".next"
+  command = "npm install"
 
 [build.environment]
   NODE_VERSION = "18"
